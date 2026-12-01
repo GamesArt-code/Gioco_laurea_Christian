@@ -1,5 +1,5 @@
 {
-  "name": "Festa di Laurea - Christian",
+  "name": "Chris Jumpstead",
   "short_name": "Chris Jumpstead",
   "start_url": "./",
   "display": "standalone",
